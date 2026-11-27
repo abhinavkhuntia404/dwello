@@ -2,7 +2,10 @@
 
 > **Cities that understand their energy.**
 
-DWELLO is a city-scale electricity simulation, adaptive digital-twin, and autonomous grid research platform. It separates physical grid simulation, digital twin state estimation, multi-agent forecasting/coordination, mathematical optimization with deterministic AC power-flow validation, and a control-room interface.
+**Live Application:** [https://dwello-iad7.vercel.app/](https://dwello-iad7.vercel.app/)  
+**API Health & Docs:** [https://dwello-backend-231c.onrender.com/api/v1/docs](https://dwello-backend-231c.onrender.com/api/v1/docs)
+
+DWELLO is a city-scale electricity simulation, adaptive digital-twin, and autonomous grid research platform. It separates physical grid simulation, digital twin state estimation, multi-agent forecasting/coordination, mathematical optimization with deterministic AC power-flow validation, and a control-room interface—starting from an interactive public landing experience that transforms via an energy nucleus into the live simulation dashboard.
 
 ---
 
