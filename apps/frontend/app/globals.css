@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-warm-ivory: #F6F5F0;
+  --color-soft-warm-grey: #EFEEE8;
+  --color-clean-white: #FFFFFF;
+  --color-cool-mist: #F0F2F2;
+  --color-mist: #E9EDF0;
+  --color-deep-graphite: #26323A;
+  --color-graphite: #263746;
+  --color-muted-grey: #74818A;
+  --color-neutral-border: #E2E5E3;
+  --color-muted-steel-blue: #7899B5;
+  --color-sage-green: #8BA994;
+  --color-muted-sand: #B5A38B;
+  --color-subdued-amber: #D6A45B;
+  --color-muted-red: #C87570;
+  --color-muted-green: #6D9D80;
+  --color-primary-30: #284A63;
+  --color-primary-40: #41627C;
+  --color-primary-90: #CBE6FF;
+  --color-primary-95: #E6F2FF;
+  --color-secondary-30: #314D3C;
+  --color-secondary-90: #CBEAD3;
+  --color-secondary-95: #D9F9E1;
+  --color-warning-30: #624000;
+  --color-warning-95: #FFEEDC;
+  --color-error-40: #914945;
+  --color-error-95: #FFEDEB;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #F6F5F0;
+    color: #26323A;
+    font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .font-mono {
+    font-family: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
