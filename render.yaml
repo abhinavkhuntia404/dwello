@@ -1,0 +1,23 @@
+databases:
+  - name: dwello-db
+    plan: free
+    databaseName: dwello
+    user: dwello
+
+services:
+  - type: web
+    name: dwello-backend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./infrastructure/docker/backend.Dockerfile
+    dockerContext: ./apps/backend
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: dwello-db
+          property: connectionString
+      - key: CORS_ORIGINS
+        sync: false
